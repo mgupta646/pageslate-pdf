@@ -1,0 +1,1 @@
+PageSlate processes inputs locally. No analytics, accounts, advertising or uploads. Only the active tab is captured on request. The editor receives a temporary local image. Check exports for sensitive information. Downloaded files remain on your device.

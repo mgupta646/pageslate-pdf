@@ -1,0 +1,122 @@
+:root {
+  --color: #3656bd;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f5f5f2;
+  color: #202935;
+  max-width: 1080px;
+  margin: auto;
+  padding: 28px;
+  font: 16px/1.5 system-ui;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color);
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+header img {
+  width: 38px;
+}
+h1 {
+  font: 500 clamp(32px, 4vw, 56px) Georgia;
+  margin: 15px 0;
+}
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  accent-color: var(--color);
+}
+button,
+select {
+  border: 1px solid var(--color);
+  color: var(--color);
+  background: white;
+  border-radius: 9px;
+  padding: 10px 15px;
+  margin: 4px;
+  cursor: pointer;
+}
+button.primary {
+  background: var(--color);
+  color: white;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+section {
+  padding: 22px;
+  border: 1px solid #dee2df;
+  background: white;
+  border-radius: 16px;
+}
+textarea {
+  width: 100%;
+  font: 20px/1.65 Georgia;
+  border: none;
+  resize: vertical;
+  padding: 12px;
+}
+p,
+output {
+  display: block;
+  color: #516069;
+  margin: 12px 0;
+}
+video {
+  width: 100%;
+  background: #141620;
+  max-height: 55vh;
+  border-radius: 14px;
+  min-height: 230px;
+}
+.tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+canvas {
+  display: block;
+  max-width: 100%;
+  margin: auto;
+  touch-action: none;
+  cursor: crosshair;
+  box-shadow: 0 1px 8px #0002;
+}
+aside {
+  position: sticky;
+  top: 0;
+  background: #f5f5f2;
+  padding: 8px 0;
+  z-index: 2;
+}
+article {
+  border-top: 1px solid #ddd;
+  padding: 10px;
+}
+#time {
+  font: 36px monospace;
+}
+a {
+  color: var(--color);
+}
+.popup {
+  width: 325px;
+  padding: 18px;
+}
+.popup button {
+  width: 95%;
+}
+small {
+  font-size: 14px;
+}

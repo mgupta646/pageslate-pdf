@@ -1,3 +1,11 @@
+# PageSlate PDF
+
+**[PageSlate source and installation](pageslate/README.md)** · [Pagination API](pageslate/paginate.mjs) · [Tests](pageslate/test.mjs)
+
+This fork adds a Chrome extension for scrolling capture, pixel masking, cropping, highlighting and multi page PDF export. The new work lives in [pageslate](pageslate). The extension uses the published 1.17.1 release. The original PDF engine and its history belong to [Hopding/pdf-lib](https://github.com/Hopding/pdf-lib) and its contributors. Their MIT license and documentation follow.
+
+## Upstream documentation
+
 <a href="https://pdf-lib.js.org">
 <h1 align="center">
 <img alt="pdf-lib" height="300" src="https://raw.githubusercontent.com/Hopding/pdf-lib-docs/master/assets/logo-full.svg?sanitize=true">

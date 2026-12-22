@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "PageSlate",
+  "version": "1.0.0",
+  "description": "Capture long web pages, crop and mask pixels, then export PNG or a paginated PDF locally.",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "PageSlate",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ]
+}

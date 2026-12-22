@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>PageSlate Studio</title
+  ><link rel="stylesheet" href="style.css" />
+  <header><img src="icon48.png" alt="" />PageSlate Studio</header>
+  <input
+    id="file"
+    aria-label="Open local image"
+    type="file"
+    accept="image/jpeg,image/png,image/webp"
+  />
+  <aside>
+    <div class="tools">
+      <select aria-label="Tool" id="tool">
+        <option>Mask</option>
+        <option>Crop</option>
+        <option>Highlight</option>
+        <option>Outline</option></select
+      ><button id="undo">Undo</button><button id="png">Save PNG</button
+      ><select aria-label="Paper" id="paper">
+        <option>A4</option>
+        <option>Letter</option></select
+      ><button id="pdf" class="primary">Save PDF</button>
+    </div>
+    <output id="status"
+      >Select an image, then drag across the area to edit. Mask replaces pixels
+      with black.</output
+    >
+  </aside>
+  <canvas id="image" hidden></canvas>
+  <script src="pdf-lib.min.js"></script>
+  <script type="module" src="studio.js"></script>
+</html>
